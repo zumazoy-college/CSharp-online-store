@@ -1,0 +1,14 @@
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\bin\Debug\net8.0\n6.exe
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\bin\Debug\net8.0\n6.deps.json
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\bin\Debug\net8.0\n6.runtimeconfig.json
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\bin\Debug\net8.0\n6.dll
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\bin\Debug\net8.0\n6.pdb
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\obj\Debug\net8.0\n6.GeneratedMSBuildEditorConfig.editorconfig
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\obj\Debug\net8.0\n6.AssemblyInfoInputs.cache
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\obj\Debug\net8.0\n6.AssemblyInfo.cs
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\obj\Debug\net8.0\n6.csproj.CoreCompileInputs.cache
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\obj\Debug\net8.0\n6.dll
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\obj\Debug\net8.0\refint\n6.dll
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\obj\Debug\net8.0\n6.pdb
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\obj\Debug\net8.0\n6.genruntimeconfig.cache
+A:\Programs\2_Microsoft_Visual_Studio\Projects\n6\obj\Debug\net8.0\ref\n6.dll
